@@ -1,0 +1,233 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Gestione del calendario settimanale, delle disponibilità e delle richieste di prenotazione delle sale.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale per la settimana selezionata.",
+      "metrics": [
+        {
+          "label": "Prenotazioni confermate",
+          "value": "12"
+        },
+        {
+          "label": "In attesa di conferma",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00",
+          "Sala Vela",
+          "Servizio Brina",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "10:00",
+          "Sala Lumo",
+          "Settore Quarzo",
+          "In attesa"
+        ],
+        [
+          "13/05/2025",
+          "14:00",
+          "Sala Corallo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "09:30",
+          "Sala Vela",
+          "Servizio Brina",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "11:00",
+          "Sala Corallo",
+          "Settore Quarzo",
+          "In attesa"
+        ],
+        [
+          "15/05/2025",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "15/05/2025",
+          "15:00",
+          "Sala Vela",
+          "Servizio Brina",
+          "Annullata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-disponibili",
+      "title": "Sale disponibili",
+      "description": "Capienza e dotazioni delle sale utilizzabili per gli incontri.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Sale con videoconferenza",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "8",
+          "Schermo, lavagna",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "12",
+          "Videoconferenza, schermo",
+          "Attiva"
+        ],
+        [
+          "Sala Corallo",
+          "6",
+          "Lavagna",
+          "Attiva"
+        ],
+        [
+          "Sala Brina",
+          "16",
+          "Videoconferenza, schermo",
+          "Attiva"
+        ],
+        [
+          "Sala Lumo",
+          "8",
+          "Schermo, lavagna",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "12",
+          "Videoconferenza, schermo",
+          "Attiva"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti da esaminare e relativo esito.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "3"
+        },
+        {
+          "label": "Accettate questa settimana",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Sala richiesta",
+        "Richiedente",
+        "Motivo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Riunione operativa",
+          "Accettata"
+        ],
+        [
+          "13/05/2025",
+          "Sala Corallo",
+          "Settore Quarzo",
+          "Incontro di coordinamento",
+          "In attesa"
+        ],
+        [
+          "14/05/2025",
+          "Sala Vela",
+          "Servizio Brina",
+          "Revisione del progetto",
+          "Accettata"
+        ],
+        [
+          "15/05/2025",
+          "Sala Brina",
+          "Ufficio Nubi",
+          "Incontro di pianificazione",
+          "In attesa"
+        ],
+        [
+          "16/05/2025",
+          "Sala Lumo",
+          "Settore Quarzo",
+          "Riunione periodica",
+          "Accettata"
+        ],
+        [
+          "16/05/2025",
+          "Sala Corallo",
+          "Servizio Brina",
+          "Confronto organizzativo",
+          "Rifiutata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Sala richiesta",
+        "Richiedente",
+        "Motivo",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
